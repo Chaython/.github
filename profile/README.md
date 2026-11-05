@@ -1,6 +1,6 @@
 <div align="center">
 
-# Chay M. · Chaython
+# Chaython
 
 **Software developer · Open-source maintainer · Windows automation · Browser engineering · Creative tools · Media workflows**
 
