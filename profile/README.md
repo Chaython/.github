@@ -16,7 +16,7 @@ I build practical tools that make complicated software and system tasks more acc
 
 | Focus | Selected impact and work |
 | --- | --- |
-| **Browser audio** | **73,000+ users** shown on Mozilla Add-ons for Volume Control in October 2026; Firefox and Chromium compatibility; per-site controls and cross-origin/DRM-aware behavior |
+| **Browser audio** | **83,000+ users** shown on Mozilla Add-ons for Volume Control in October 2026; Firefox and Chromium compatibility; per-site controls and cross-origin/DRM-aware behavior |
 | **Windows desktop software** | Major GUI, workflow, update, package-management, diagnostics and performance work on Windows Maintenance Tool, an extended fork of the original project |
 | **Creative and media software** | Chay's Photo Studio, Rust Encoder, and work on video/AV1-related features in FilmCraft |
 | **Open-source maintenance** | Contributions, forks, packaging, fixes and experiments across **60+ GitHub repositories**, including upstream synchronization and release automation |
