@@ -18,7 +18,7 @@ I build practical tools that make complicated software and system tasks more acc
 | --- | --- |
 | **Browser audio** | **81,758 Firefox users** shown on Mozilla Add-ons when checked on December 10, 2026; Firefox and Chromium compatibility; per-site controls and cross-origin/DRM-aware behavior |
 | **Windows desktop software** | Major GUI, workflow, update, package-management, diagnostics and performance work on Windows Maintenance Tool, an extended fork of the original project |
-| **Creative and media software** | Chay's Photo Studio, Rust Encoder, and work on video/AV1-related features in FilmCraft |
+| **Creative and media software** | Chay's Photo Studio and Rust Encoder |
 | **Open-source maintenance** | Contributions, forks, packaging, fixes and experiments across **60+ GitHub repositories**, including upstream synchronization and release automation |
 | **Engineering approach** | Responsive desktop UIs, background workers, defensive error handling, regression tests, release pipelines, real-world compatibility and honest feature documentation |
 
@@ -91,15 +91,6 @@ A Rust-native desktop media conversion and processing app with an embedded playe
 **Status:** An active project, not yet a one-for-one replacement for mature post-production software.  
 [See Rust Encoder →](https://github.com/Chaython/Rust-Encoder)
 
-### 🎞️ [FilmCraft](https://github.com/Chaython/filmcraft)
-**Rust · Video editing · Codec work · AV1/HDR research**
-
-Work in a fork of the [ArtCraft](https://github.com/ArtCraft) video-editing ecosystem, with an emphasis on reviewing, integrating and validating AV1-related encoding/decoding changes, hardware paths, color precision and HDR handling. This is collaborative, evolving codec work; I do not represent experimental paths as universally validated.
-
-[Explore the fork →](https://github.com/Chaython/filmcraft)
-
----
-
 ## Additional projects and areas of contribution
 
 | Project | What I've been working on |
@@ -117,7 +108,7 @@ Work in a fork of the [ArtCraft](https://github.com/ArtCraft) video-editing ecos
 | [SteamAchievementManager](https://github.com/Chaython/SteamAchievementManager) and [LGTVCompanion](https://github.com/Chaython/LGTVCompanion) | Maintenance and customization of existing community software |
 | [Useful Windows scripts](https://github.com/Chaython/useful-scripts-to-fix-windows) | Smaller automation, cleanup and troubleshooting tools |
 
-**Archived / cancelled projects:** SharpEmu was cancelled and its repository deleted; it is no longer an active project.
+**Archived / discontinued projects:** SharpEmu — my fork was deleted; the upstream project remains available. FilmCraft — I have stopped working on the project.
 
 **A note on attribution:** Several repositories above are forks of existing projects. I distinguish original products, maintained forks, enhancements and experiments, and credit the upstream developers in their project repositories. Project licenses and feature-completeness vary.
 
