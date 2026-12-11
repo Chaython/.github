@@ -16,7 +16,7 @@ I build practical tools that make complicated software and system tasks more acc
 
 | Focus | Selected impact and work |
 | --- | --- |
-| **Browser audio** | **83,000+ users** shown on Mozilla Add-ons for Volume Control in October 2026; Firefox and Chromium compatibility; per-site controls and cross-origin/DRM-aware behavior |
+| **Browser audio** | **81,758 Firefox users** shown on Mozilla Add-ons when checked on December 10, 2026; Firefox and Chromium compatibility; per-site controls and cross-origin/DRM-aware behavior |
 | **Windows desktop software** | Major GUI, workflow, update, package-management, diagnostics and performance work on Windows Maintenance Tool, an extended fork of the original project |
 | **Creative and media software** | Chay's Photo Studio, Rust Encoder, and work on video/AV1-related features in FilmCraft |
 | **Open-source maintenance** | Contributions, forks, packaging, fixes and experiments across **60+ GitHub repositories**, including upstream synchronization and release automation |
@@ -26,7 +26,7 @@ I build practical tools that make complicated software and system tasks more acc
 
 ### Recognition and usage
 
-- **Volume Control:** Mozilla Add-ons listed **73,348 Firefox users** when checked on **October 15, 2026**. User counts fluctuate; the [live listing](https://addons.mozilla.org/en-US/firefox/addon/volume-control-boost-volume/) is the current source.
+- **Volume Control:** Mozilla Add-ons listed **81,758 Firefox users** when checked on **December 10, 2026**. Counts fluctuate; the [live listing](https://addons.mozilla.org/en-US/firefox/addon/volume-control-boost-volume/) is the current source.
 - **Windows Maintenance Tool:** Featured in [Neowin's April 2026 coverage of WMT's expanding features](https://www.neowin.net/news/this-useful-unofficial-script-for-fixing-windows-11-is-getting-many-new-features/). The project predates my fork; I focus on extending and improving the GUI and associated workflows.
 - **Public development:** Active work spans user-facing software, systems administration, media processing, build automation, cross-platform packaging, debugging and research prototypes.
 
@@ -107,7 +107,7 @@ Work in a fork of the [ArtCraft](https://github.com/ArtCraft) video-editing ecos
 | [Brave Portable Updater](https://github.com/Chaython/Brave-Portable-Updater) | PowerShell and Rust launchers, Stable/Beta/Nightly channel management, portable profiles, update scheduling and Windows environment isolation experiments |
 | [EquicordPlus](https://github.com/Chaython/EquicordPlus) | An extended **Equicord fork** with user plugins, microphone/camera and screenshare diagnostics, upstream syncing, build workflows and release packaging |
 | [AnyPS5](https://github.com/Chaython/AnyPS5) | An **upstream-based fork** exploring console executable interoperability, PRX/SELF handling, relinking and a Windows GUI |
-| [SharpEmu](https://github.com/Chaython/sharpemu) | Experimental C# PS5 emulation and runtime/graphics compatibility work; early research stage |
+
 | [Better Chrome Mic JS](https://github.com/Chaython/Better-Chrome-Mic-JS) | Chromium microphone and WebRTC capture adjustments |
 | [TwitchDropsMiner](https://github.com/Chaython/TwitchDropsMiner) | Maintenance of a fork: campaign detection, GUI responsiveness, packaging and runtime fixes |
 | [windhawk-mods](https://github.com/Chaython/windhawk-mods) | Windows shell/UI customization and modding |
@@ -116,6 +116,8 @@ Work in a fork of the [ArtCraft](https://github.com/ArtCraft) video-editing ecos
 | [ShaderBridge](https://github.com/Chaython/ShaderBridge) and [ReShade shaders](https://github.com/Chaython/reshade-shaders) | Graphics and shader-related tools and experiments |
 | [SteamAchievementManager](https://github.com/Chaython/SteamAchievementManager) and [LGTVCompanion](https://github.com/Chaython/LGTVCompanion) | Maintenance and customization of existing community software |
 | [Useful Windows scripts](https://github.com/Chaython/useful-scripts-to-fix-windows) | Smaller automation, cleanup and troubleshooting tools |
+
+**Archived / cancelled projects:** SharpEmu was cancelled and its repository deleted; it is no longer an active project.
 
 **A note on attribution:** Several repositories above are forks of existing projects. I distinguish original products, maintained forks, enhancements and experiments, and credit the upstream developers in their project repositories. Project licenses and feature-completeness vary.
 
