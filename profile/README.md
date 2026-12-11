@@ -1,6 +1,6 @@
 <div align="center">
 
-# Chaython
+<img src="https://raw.githubusercontent.com/Chaython/.github/main/profile/assets/chaython-terminal.svg" alt="Chaython terminal header" width="600" />
 
 **Software developer · Open-source maintainer · Windows automation · Browser engineering · Creative tools · Media workflows**
 
