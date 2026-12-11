@@ -97,7 +97,6 @@ A Rust-native desktop media conversion and processing app with an embedded playe
 | --- | --- |
 | [Brave Portable Updater](https://github.com/Chaython/Brave-Portable-Updater) | PowerShell and Rust launchers, Stable/Beta/Nightly channel management, portable profiles, update scheduling and Windows environment isolation experiments |
 | [EquicordPlus](https://github.com/Chaython/EquicordPlus) | An extended **Equicord fork** with user plugins, microphone/camera and screenshare diagnostics, upstream syncing, build workflows and release packaging |
-| [AnyPS5](https://github.com/Chaython/AnyPS5) | An **upstream-based fork** exploring console executable interoperability, PRX/SELF handling, relinking and a Windows GUI |
 
 | [Better Chrome Mic JS](https://github.com/Chaython/Better-Chrome-Mic-JS) | Chromium microphone and WebRTC capture adjustments |
 | [TwitchDropsMiner](https://github.com/Chaython/TwitchDropsMiner) | Maintenance of a fork: campaign detection, GUI responsiveness, packaging and runtime fixes |
@@ -108,7 +107,7 @@ A Rust-native desktop media conversion and processing app with an embedded playe
 | [SteamAchievementManager](https://github.com/Chaython/SteamAchievementManager) and [LGTVCompanion](https://github.com/Chaython/LGTVCompanion) | Maintenance and customization of existing community software |
 | [Useful Windows scripts](https://github.com/Chaython/useful-scripts-to-fix-windows) | Smaller automation, cleanup and troubleshooting tools |
 
-**Archived / discontinued projects:** SharpEmu — my fork was deleted; the upstream project remains available. FilmCraft — I have stopped working on the project.
+**Archived / discontinued projects:** SharpEmu — my fork was deleted; the upstream project remains available. FilmCraft — I have stopped working on the project. AnyPS5 — I have stopped working on the project; it is no longer active.
 
 **A note on attribution:** Several repositories above are forks of existing projects. I distinguish original products, maintained forks, enhancements and experiments, and credit the upstream developers in their project repositories. Project licenses and feature-completeness vary.
 
