@@ -107,7 +107,7 @@ A Rust-native desktop media conversion and processing app with an embedded playe
 | [SteamAchievementManager](https://github.com/Chaython/SteamAchievementManager) and [LGTVCompanion](https://github.com/Chaython/LGTVCompanion) | Maintenance and customization of existing community software |
 | [Useful Windows scripts](https://github.com/Chaython/useful-scripts-to-fix-windows) | Smaller automation, cleanup and troubleshooting tools |
 
-**Archived / discontinued projects:** SharpEmu — my fork was deleted; the upstream project remains available. FilmCraft — I have stopped working on the project. AnyPS5 — I have stopped working on the project; it is no longer active.
+**Archived / discontinued projects:** SharpEmu — my fork was deleted; the upstream project remains available. FilmCraft — I have stopped working on the project. AnyPS5 — I have stopped working on the project; it is no longer active. Victory-RT — cancelled project; no longer active.
 
 **A note on attribution:** Several repositories above are forks of existing projects. I distinguish original products, maintained forks, enhancements and experiments, and credit the upstream developers in their project repositories. Project licenses and feature-completeness vary.
 
