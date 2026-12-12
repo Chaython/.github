@@ -1,6 +1,5 @@
 <div align="center">
-
-<img width="650" height="165" alt="gemini-svg" src="https://github.com/user-attachments/assets/6b8f0e69-f5b2-4a8f-97e5-b451c95f6d14" />
+<img width="650" height="165" alt="Chaython Terminal" src="https://github.com/user-attachments/assets/6dbc8dd1-8a16-4049-8dc7-ca2ad9a46094" />
 
 
 **Software developer · Open-source maintainer · Windows automation · Browser engineering · Creative tools · Media workflows**
